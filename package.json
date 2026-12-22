@@ -94,7 +94,8 @@
     "semver@npm:^6.0.0": "6.3.2",
     "semver@npm:^6.3.0": "6.3.2",
     "semver@npm:^6.3.1": "6.3.2",
-    "semver@npm:~7.5.4": "7.8.6"
+    "semver@npm:~7.5.4": "7.8.6",
+    "parse5@npm:^7.1.2": "8.1.1"
   },
   "devDependencies": {
     "@qiwi/multi-semantic-release": "^7.1.2",
